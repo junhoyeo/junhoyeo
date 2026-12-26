@@ -1,5 +1,9 @@
-<a href="http://junho.io/about" title="Website">
+<a href="http://junho.io" title="Website">
   <img alt="Hello, I'm Junho Yeo" src="https://github.com/junhoyeo/junhoyeo/raw/main/images/title-2.png" width="612" />
+</a>
+
+<a href="">
+  <img alt="Tokscale Wrapped 2026" src="https://tokscale.ai/u/junhoyeo/wrapped/2026/card?format=wide&theme=dark&preview=1" />
 </a>
 
 <!---
