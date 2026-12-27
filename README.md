@@ -2,7 +2,7 @@
   <img alt="Hello, I'm Junho Yeo" src="https://github.com/junhoyeo/junhoyeo/raw/main/images/title-2.png" width="612" />
 </a>
 
-<a href="">
+<a href="https://tokscale.ai">
   <img alt="Tokscale Wrapped 2026" src="https://tokscale.ai/u/junhoyeo/wrapped/2026/card?format=wide&theme=dark&preview=1" />
 </a>
 
